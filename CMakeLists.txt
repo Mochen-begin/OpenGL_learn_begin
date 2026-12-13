@@ -186,7 +186,7 @@ target_link_libraries(008_transformations PRIVATE
 target_include_directories(008_transformations PRIVATE
  "E:/OpenGl_learn/OpenGl_learn_begin"
 )
-#=========================程序8：008_transformations==========================
+#=========================程序9：009_CoordinateSystems==========================
 add_executable(009_CoordinateSystems
 "009_CoordinateSystems/CoordinateSystems.cpp"
 "E:/OpenGl_learn/OpenGl_learn_begin/Shader.cpp"
@@ -201,4 +201,20 @@ target_link_libraries(009_CoordinateSystems PRIVATE
  )
  target_include_directories(009_CoordinateSystems PRIVATE 
  "E:/OpenGl_learn/OpenGl_learn_begin"
+ )
+ #=========================程序10：010_Camera==========================
+ add_executable(010_Camera
+ "010_Camera/camera.cpp"
+ "E:/OpenGL_learn/OpenGl_learn_begin/Shader.cpp"
+ ${GLAD_SRC}
+ )
+ target_link_libraries(010_Camera PRIVATE
+    glfw3
+    opengl32.lib
+    user32.lib 
+    gdi32.lib 
+    shell32.lib 
+ )
+ target_include_directories(010_Camera PRIVATE 
+  "E:/OpenGl_learn/OpenGl_learn_begin"
  )

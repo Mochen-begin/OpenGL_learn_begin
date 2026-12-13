@@ -157,7 +157,7 @@ int main()
 	unsigned int VAO, VBO, EBO;
 	glGenVertexArrays(1, &VAO);
 	glBindVertexArray(VAO);
-	//VBO
+	//VAO
 	float indicesV[] =
 	{
 		-0.5f, -0.5f, -0.5f,  0.0f, 0.0f,
